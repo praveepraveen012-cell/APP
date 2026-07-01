@@ -1,0 +1,6 @@
+{
+  "name": "Mobile & Laptop E-Commerce Store",
+  "description": "An interactive, animated e-commerce storefront for premium smartphones and high-performance laptops with advanced comparison, customizable builds, and immersive cart experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
